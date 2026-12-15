@@ -49,11 +49,23 @@
     <Analyzer Include="D:\Downloads\làm game\Uh\6000.3.11f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\SciFi Warehouse Kit\Demo\Scripts\PushPhysics.cs" />
+    <Compile Include="Assets\_Project\Scripts\Systems\Health.cs" />
+    <Compile Include="Assets\_Project\Scripts\Player\FirstPersonLook.cs" />
+    <Compile Include="Assets\_Project\Scripts\Systems\WeaponRecoil.cs" />
     <Compile Include="Assets\_Project\Scripts\Player\PlayerMovement.cs" />
+    <Compile Include="Assets\_Project\Scripts\Player\PlayerShooter.cs" />
     <Compile Include="Assets\_Project\Scripts\AI\IState.cs" />
+    <Compile Include="Assets\SciFi Warehouse Kit\Demo\Scripts\PlayRandomSound.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\_Project\Scripts\AI\StateMachine.cs" />
+    <Compile Include="Assets\SciFi Warehouse Kit\Demo\Scripts\MouseComponent.cs" />
+    <Compile Include="Assets\_Project\Scripts\ZombieAnimationBridge.cs" />
+    <Compile Include="Assets\_Project\Scripts\RaycastGun.cs" />
+    <Compile Include="Assets\SciFi Warehouse Kit\Demo\Scripts\LightFlicker.cs" />
+    <Compile Include="Assets\SciFi Warehouse Kit\Demo\Scripts\PlayerMovement.cs" />
     <Compile Include="Assets\_Project\Scripts\AI\EnemyAI.cs" />
+    <Compile Include="Assets\_Project\Scripts\Systems\GameHUD.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Starter Assets\Sample\Environment\Shaders\Built-in_RP\Triplanar.shader" />
